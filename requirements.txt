@@ -1,0 +1,4 @@
+openai
+python-dotenv
+gradio==5.33.1
+pylint
